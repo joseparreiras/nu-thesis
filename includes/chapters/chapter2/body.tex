@@ -1,0 +1,133 @@
+\chapter{Figures, Tables, and Citations}
+
+\begin{chapterabstract}
+  This chapter demonstrates how to effectively use figures, tables,
+  and citations within the dissertation template. The template
+  provides automated numbering, cross-referencing, and list
+  generation for all visual elements and references. This section
+  explains the proper usage of figures like
+  \texttt{dummy\_figure.tex}, tables like \texttt{dummy\_table.tex},
+  and how to implement citations using the natbib package.
+\end{chapterabstract}
+
+\section{Including Figures}
+
+The template supports easy inclusion of figures with automatic
+numbering and list generation:
+
+\begin{itemize}
+  \item \textbf{Figure Files}: Store figure code in
+    \texttt{assets/images/} directory
+  \item \textbf{Inclusion}: Use \texttt{\textbackslash
+    input\{assets/images/filename\}} to include figures
+  \item \textbf{Automatic Numbering}: Figures are automatically
+    numbered (Figure 1, Figure 2, etc.)
+  \item \textbf{List Generation}: All figures appear in the "List of
+    Figures" section
+  \item \textbf{Cross-referencing}: Use \texttt{\textbackslash
+    ref\{fig:label\}} to reference figures
+\end{itemize}
+
+\subsection{Figure Example}
+
+The template includes a dummy figure example
+(\texttt{dummy\_figure.tex}) that demonstrates proper figure formatting:
+
+\input{assets/images/dummy_figure}
+
+This figure shows how to:
+\begin{itemize}
+  \item Use proper figure environments with placement options
+  \item Include descriptive captions
+  \item Set appropriate labels for cross-referencing
+  \item Maintain consistent formatting across all figures
+\end{itemize}
+
+\section{Including Tables}
+
+Tables follow a similar pattern to figures with automatic numbering
+and list generation:
+
+\begin{itemize}
+  \item \textbf{Table Files}: Store table code in
+    \texttt{assets/tables/} directory
+  \item \textbf{Inclusion}: Use \texttt{\textbackslash
+    input\{assets/tables/filename\}} to include tables
+  \item \textbf{Automatic Numbering}: Tables are automatically
+    numbered (Table 1, Table 2, etc.)
+  \item \textbf{List Generation}: All tables appear in the "List of
+    Tables" section
+  \item \textbf{Cross-referencing}: Use \texttt{\textbackslash
+    ref\{tab:label\}} to reference tables
+\end{itemize}
+
+\subsection{Table Example}
+
+The template includes a dummy table example
+(\texttt{dummy\_table.tex}) that demonstrates proper table formatting:
+
+\input{assets/tables/dummy_table}
+
+This table shows how to:
+\begin{itemize}
+  \item Use proper table environments with placement options
+  \item Include descriptive captions
+  \item Set appropriate labels for cross-referencing
+  \item Maintain consistent formatting across all tables
+\end{itemize}
+
+\section{Citations with natbib}
+
+The template uses the natbib package for comprehensive citation
+management. This system provides:
+
+\begin{itemize}
+  \item \textbf{Flexible Citation Styles}: Support for various citation formats
+  \item \textbf{Automatic Bibliography}: Integration with BibTeX for
+    reference management
+  \item \textbf{Cross-referencing}: Easy linking between citations
+    and references
+  \item \textbf{Consistent Formatting}: Automatic formatting
+    according to style guidelines
+\end{itemize}
+
+\subsection{Citation Commands}
+
+The natbib package provides several citation commands:
+
+\begin{itemize}
+  \item \texttt{\textbackslash citep\{key\}} - Parenthetical
+    citation: (Author, Year)
+  \item \texttt{\textbackslash citet\{key\}} - Text citation: Author (Year)
+  \item \texttt{\textbackslash citeauthor\{key\}} - Author only: Author
+  \item \texttt{\textbackslash citeyear\{key\}} - Year only: Year
+  \item \texttt{\textbackslash cite\{key\}} - Default citation format
+\end{itemize}
+
+\subsection{Example Citations}
+
+Here are examples of how citations work in the template:
+
+\begin{itemize}
+  \item Parenthetical citation: \citep{example2023}
+  \item Text citation: \citet{example2023}
+  \item Author only: \citeauthor{example2023}
+  \item Year only: \citeyear{example2023}
+\end{itemize}
+
+\section{Best Practices}
+
+When using figures, tables, and citations:
+
+\begin{itemize}
+  \item \textbf{Consistent Labeling}: Use descriptive labels (e.g.,
+    \texttt{fig:methodology}, \texttt{tab:results})
+  \item \textbf{Clear Captions}: Write informative captions that
+    explain the content
+  \item \textbf{Proper Placement}: Use appropriate placement options
+    (\texttt{[htb]}, \texttt{[H]}, etc.)
+  \item \textbf{Cross-referencing}: Always reference figures and
+    tables in the text
+  \item \textbf{Citation Consistency}: Use consistent citation styles
+    throughout your dissertation
+\end{itemize}

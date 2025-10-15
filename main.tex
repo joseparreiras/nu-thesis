@@ -1,0 +1,103 @@
+% =============================================================================
+% Northwestern University PhD Dissertation
+% =============================================================================
+% Main document file for PhD dissertation following TGS requirements
+%
+% Author: José Parreiras Antunes Neto
+% Date: June 2025
+% Program: Finance
+% =============================================================================
+
+% =============================================================================
+% DOCUMENT CLASS AND BASIC SETUP
+% =============================================================================
+
+\documentclass[12pt]{nu-thesis}
+
+% Debug: Show overfull boxes (remove in final version)
+\overfullrule=5pt
+
+% =============================================================================
+% PACKAGE IMPORTS
+% =============================================================================
+
+% Custom preamble packages
+\usepackage{preamble/packages}
+\usepackage{preamble/math}
+
+% Sample text generation (remove in final version)
+\usepackage{lipsum}
+
+% =============================================================================
+% BIBLIOGRAPHY AND GLOSSARIES SETUP
+% =============================================================================
+
+% Bibliography resource
+\addbibresource{includes/references.bib}
+
+% Glossaries and acronyms
+\input{includes/glossaries.tex}
+\makeglossaries
+
+% =============================================================================
+% DOCUMENT METADATA
+% =============================================================================
+
+\title{My Title}
+\author{My Name}
+\degreefield{My Program}
+\date{June 2025}
+
+% =============================================================================
+% GRAPHICS AND ASSETS
+% =============================================================================
+
+% Set graphics path for images
+\graphicspath{{assets/images/}}
+
+% =============================================================================
+% DOCUMENT BODY
+% =============================================================================
+
+\begin{document}
+
+% Title page
+\maketitle
+
+% Copyright page (optional)
+\makecopyrightpage
+
+% Abstract
+\include{includes/abstract}
+
+% Acknowledgements
+\include{includes/acknowledgements}
+
+% Abbreviations and glossary pages
+\makeabbreviationspage
+\makeglossarypage
+
+% Table of contents and lists
+\maketableofcontents
+\makelistoffigures
+\makelistoftables
+
+% Chapter 1
+\include{includes/chapters/chapter1/body}
+
+% Chapter 2
+\include{includes/chapters/chapter2/body}
+
+% Bibliography
+\makebibliography
+
+\appendix
+
+% Appendix A
+\include{includes/chapters/chapter1/appendix}
+
+\end{document}
+
+% =============================================================================
+% END OF DOCUMENT
+% =============================================================================

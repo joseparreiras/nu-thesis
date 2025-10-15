@@ -1,0 +1,12 @@
+% Dummy figure include
+% Usage: \input{assets/images/dummy_figure}
+% Optional placement: [t], [b], [h], [H]
+
+% This creates a placeholder figure that can be included in the text
+\begin{figure}[htb]
+  \centering
+  % Placeholder box figure using \fbox and \rule to reserve space
+  \fbox{\rule[0pt]{0pt}{0.6\linewidth}\rule{0.8\linewidth}{0pt}}
+  \caption{Dummy figure caption describing what this placeholder illustrates.}
+  \label{fig:dummy}
+\end{figure}
